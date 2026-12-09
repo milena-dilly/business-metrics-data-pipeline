@@ -4,16 +4,6 @@ This project is a production-style Python ETL pipeline that ingests business tra
 
 The implementation is intentionally practical rather than overengineered. It uses a modular package layout, environment-based configuration, JSON logging, schema validation with Pydantic, and a clear extract -> transform -> validate -> load execution path.
 
-## Repository Readiness
-
-This repository is ready to publish on GitHub. It includes:
-
-- modular ETL code with realistic input data
-- environment-based configuration
-- Docker assets for PostgreSQL and the app
-- unit tests for transformation logic
-- a GitHub Actions CI workflow that validates syntax and runs tests on Python 3.11, 3.12, and 3.13
-
 ## Architecture Overview
 
 The pipeline follows a layered ETL design:
